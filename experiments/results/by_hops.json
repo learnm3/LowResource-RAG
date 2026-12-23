@@ -1,0 +1,98 @@
+{
+  "1": {
+    "naive": {
+      "n": 11,
+      "EM": 1.0,
+      "F1": 1.0,
+      "MRR": 1.0,
+      "PathAcc": 1.0,
+      "PathSupport": 1.0,
+      "HallucinationRate": 0.0,
+      "AbstainRate": 0.0,
+      "HighConfError": 0.0,
+      "Latency_ms": 0.0118,
+      "Correct": 11,
+      "Abstain": 0,
+      "PathEvaluated": 11
+    },
+    "full": {
+      "n": 11,
+      "EM": 1.0,
+      "F1": 1.0,
+      "MRR": 1.0,
+      "PathAcc": 0.7273,
+      "PathSupport": 1.0,
+      "HallucinationRate": 0.0,
+      "AbstainRate": 0.0,
+      "HighConfError": 0.0,
+      "Latency_ms": 0.02,
+      "Correct": 11,
+      "Abstain": 0,
+      "PathEvaluated": 11
+    }
+  },
+  "2": {
+    "naive": {
+      "n": 13,
+      "EM": 0.3846,
+      "F1": 0.3846,
+      "MRR": 0.5,
+      "PathAcc": 0.0,
+      "PathSupport": 0.3846,
+      "HallucinationRate": 0.6154,
+      "AbstainRate": 0.0,
+      "HighConfError": 0.5385,
+      "Latency_ms": 0.0131,
+      "Correct": 5,
+      "Abstain": 0,
+      "PathEvaluated": 13
+    },
+    "full": {
+      "n": 13,
+      "EM": 1.0,
+      "F1": 1.0,
+      "MRR": 1.0,
+      "PathAcc": 0.8462,
+      "PathSupport": 1.0,
+      "HallucinationRate": 0.0,
+      "AbstainRate": 0.0,
+      "HighConfError": 0.0,
+      "Latency_ms": 0.0215,
+      "Correct": 13,
+      "Abstain": 0,
+      "PathEvaluated": 13
+    }
+  },
+  "3": {
+    "naive": {
+      "n": 1,
+      "EM": 0.0,
+      "F1": 0.0,
+      "MRR": 0.0,
+      "PathAcc": 0.0,
+      "PathSupport": 0.0,
+      "HallucinationRate": 1.0,
+      "AbstainRate": 0.0,
+      "HighConfError": 0.0,
+      "Latency_ms": 0.01,
+      "Correct": 0,
+      "Abstain": 0,
+      "PathEvaluated": 1
+    },
+    "full": {
+      "n": 1,
+      "EM": 1.0,
+      "F1": 1.0,
+      "MRR": 1.0,
+      "PathAcc": 1.0,
+      "PathSupport": 1.0,
+      "HallucinationRate": 0.0,
+      "AbstainRate": 0.0,
+      "HighConfError": 0.0,
+      "Latency_ms": 0.02,
+      "Correct": 1,
+      "Abstain": 0,
+      "PathEvaluated": 1
+    }
+  }
+}

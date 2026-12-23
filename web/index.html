@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LowResource-RAG · 低资源语言检索增强推理系统</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">R</div>
+      <div>
+        <h1>LowResource-RAG</h1>
+        <p>面向低资源语言的检索增强推理系统 · A*/MCTS 路径搜索 + 小样本特征校准</p>
+      </div>
+    </div>
+    <div class="status" id="status"><span class="dot"></span><span id="statusText">连接中…</span></div>
+  </header>
+
+  <main class="grid">
+    <section class="panel left">
+      <div class="panel-head"><span class="idx">01</span><h2>输入问题</h2></div>
+      <p class="hint">目标语言：斯瓦希里语（Kiswahili）。可直接选用下方示例，或输入自定义问题。</p>
+      <textarea id="q" rows="4" spellcheck="false"
+        placeholder="例：Mji mkuu wa nchi ambayo Mlima Kilimanjaro unapatikana ni upi?"></textarea>
+      <div class="examples" id="examples"></div>
+
+      <div class="controls">
+        <label class="field">
+          <span>推理策略</span>
+          <select id="mode">
+            <option value="full">完整系统（检索 + A*/MCTS + 特征校准）</option>
+            <option value="fused_nocal">消融：去掉特征校准</option>
+            <option value="naive">基线：朴素 RAG（检索 + 规则抽取）</option>
+            <option value="astar">消融：仅 A* 路径搜索</option>
+            <option value="mcts">消融：仅 MCTS 路径搜索</option>
+            <option value="bm25">基线：字符 n-gram BM25</option>
+            <option value="tfidf">基线：字符 TF-IDF 余弦</option>
+          </select>
+        </label>
+        <button id="run"><span class="btn-icon">▶</span> 开始推理</button>
+      </div>
+
+      <div class="dataset" id="dataset"></div>
+    </section>
+
+    <section class="panel right">
+      <div class="panel-head"><span class="idx">02</span><h2>推理结果</h2>
+        <span class="latency" id="latency"></span></div>
+
+      <div id="empty" class="empty">
+        <div class="empty-icon">◇</div>
+        <p>选择示例问题并点击「开始推理」</p>
+        <p class="sub">系统将展示答案、置信度、多跳推理路径与检索证据</p>
+      </div>
+
+      <div id="result" hidden>
+        <div class="answer-card" id="answerCard">
+          <div class="label">答案 / Jibu</div>
+          <div class="answer" id="answer"></div>
+          <div class="conf-row">
+            <div class="conf-track"><div class="conf-fill" id="confFill"></div></div>
+            <div class="conf-text" id="confText"></div>
+          </div>
+          <div class="tags" id="tags"></div>
+        </div>
+
+        <div class="block">
+          <div class="block-title">推理路径 <span id="pathMeta"></span></div>
+          <div class="path" id="path"></div>
+        </div>
+
+        <div class="block">
+          <div class="block-title">检索证据 <span>Top-3 文档知识卡</span></div>
+          <div class="evidence" id="evidence"></div>
+        </div>
+
+        <div class="block">
+          <div class="block-title">候选答案 <span>Top-3</span></div>
+          <div class="candidates" id="candidates"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>字符 n-gram BM25 + TF-IDF 混合检索</span><i></i>
+    <span>A* / MCTS 路径搜索</span><i></i>
+    <span>逻辑回归特征校准与拒答门控</span><i></i>
+    <span>Python 标准库 · 零第三方依赖</span>
+  </footer>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

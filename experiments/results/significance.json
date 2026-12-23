@@ -1,0 +1,34 @@
+{
+  "n": 29,
+  "CI95_Wilson": {
+    "full_EM": [
+      0.6944,
+      0.945
+    ],
+    "naive_EM": [
+      0.3755,
+      0.7159
+    ],
+    "full_hallucination": [
+      0.0061,
+      0.1718
+    ],
+    "fused_nocal_hallucination": [
+      0.055,
+      0.3056
+    ]
+  },
+  "exact_McNemar": {
+    "EM_full_vs_naive": {
+      "full_only_correct": 9,
+      "naive_only_correct": 0,
+      "p_two_sided": 0.0039
+    },
+    "hallucination_full_vs_fused_nocal": {
+      "full_only_hallucination": 0,
+      "fused_only_hallucination": 3,
+      "p_two_sided": 0.25
+    }
+  },
+  "note": "b/c 为配对不一致方向的样本数；精确 McNemar 为双侧；置信区间不假设正态。"
+}

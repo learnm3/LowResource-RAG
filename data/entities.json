@@ -1,0 +1,217 @@
+{
+  "tanzania": [
+    "Tanzania",
+    "坦桑尼亚",
+    "nchi"
+  ],
+  "kenya": [
+    "Kenya",
+    "肯尼亚",
+    "nchi"
+  ],
+  "uganda": [
+    "Uganda",
+    "乌干达",
+    "nchi"
+  ],
+  "rwanda": [
+    "Rwanda",
+    "卢旺达",
+    "nchi"
+  ],
+  "burundi": [
+    "Burundi",
+    "布隆迪",
+    "nchi"
+  ],
+  "ethiopia": [
+    "Ethiopia",
+    "埃塞俄比亚",
+    "nchi"
+  ],
+  "sudan_kusini": [
+    "Sudan Kusini",
+    "南苏丹",
+    "nchi"
+  ],
+  "afrika_kusini": [
+    "Afrika Kusini",
+    "南非",
+    "nchi"
+  ],
+  "msumbiji": [
+    "Msumbiji",
+    "莫桑比克",
+    "nchi"
+  ],
+  "somalia": [
+    "Somalia",
+    "索马里",
+    "nchi"
+  ],
+  "dodoma": [
+    "Dodoma",
+    "多多马",
+    "mji"
+  ],
+  "dar_es_salaam": [
+    "Dar es Salaam",
+    "达累斯萨拉姆",
+    "mji"
+  ],
+  "nairobi": [
+    "Nairobi",
+    "内罗毕",
+    "mji"
+  ],
+  "kampala": [
+    "Kampala",
+    "坎帕拉",
+    "mji"
+  ],
+  "kigali": [
+    "Kigali",
+    "基加利",
+    "mji"
+  ],
+  "gitega": [
+    "Gitega",
+    "基特加",
+    "mji"
+  ],
+  "bujumbura": [
+    "Bujumbura",
+    "布琼布拉",
+    "mji"
+  ],
+  "addis_ababa": [
+    "Addis Ababa",
+    "亚的斯亚贝巴",
+    "mji"
+  ],
+  "pretoria": [
+    "Pretoria",
+    "比勒陀利亚",
+    "mji"
+  ],
+  "juba": [
+    "Juba",
+    "朱巴",
+    "mji"
+  ],
+  "maputo": [
+    "Maputo",
+    "马普托",
+    "mji"
+  ],
+  "arusha": [
+    "Arusha",
+    "阿鲁沙",
+    "mji"
+  ],
+  "mombasa": [
+    "Mombasa",
+    "蒙巴萨",
+    "mji"
+  ],
+  "kilimanjaro": [
+    "Mlima Kilimanjaro",
+    "乞力马扎罗山",
+    "mlima"
+  ],
+  "mlima_kenya": [
+    "Mlima Kenya",
+    "肯尼亚山",
+    "mlima"
+  ],
+  "serengeti": [
+    "Hifadhi ya Serengeti",
+    "塞伦盖蒂国家公园",
+    "hifadhi"
+  ],
+  "maasai_mara": [
+    "Hifadhi ya Maasai Mara",
+    "马赛马拉保护区",
+    "hifadhi"
+  ],
+  "ziwa_victoria": [
+    "Ziwa Victoria",
+    "维多利亚湖",
+    "ziwa"
+  ],
+  "ziwa_tanganyika": [
+    "Ziwa Tanganyika",
+    "坦噶尼喀湖",
+    "ziwa"
+  ],
+  "mto_tana": [
+    "Mto Tana",
+    "塔纳河",
+    "mto"
+  ],
+  "bahari_hindi": [
+    "Bahari ya Hindi",
+    "印度洋",
+    "bahari"
+  ],
+  "pwani_afmashariki": [
+    "Pwani ya Afrika Mashariki",
+    "东非海岸",
+    "eneo"
+  ],
+  "nyerere": [
+    "Julius Nyerere",
+    "朱利叶斯·尼雷尔",
+    "mtu"
+  ],
+  "kenyatta": [
+    "Jomo Kenyatta",
+    "乔莫·肯雅塔",
+    "mtu"
+  ],
+  "mandela": [
+    "Nelson Mandela",
+    "纳尔逊·曼德拉",
+    "mtu"
+  ],
+  "museveni": [
+    "Yoweri Museveni",
+    "约韦里·穆塞韦尼",
+    "mtu"
+  ],
+  "samia": [
+    "Samia Suluhu Hassan",
+    "萨米娅·苏卢胡·哈桑",
+    "mtu"
+  ],
+  "ruto": [
+    "William Ruto",
+    "威廉·鲁托",
+    "mtu"
+  ],
+  "eac": [
+    "Jumuiya ya Afrika Mashariki",
+    "东非共同体",
+    "shirika"
+  ],
+  "au": [
+    "Umoja wa Afrika",
+    "非洲联盟",
+    "shirika"
+  ],
+  "kiswahili": [
+    "Kiswahili",
+    "斯瓦希里语",
+    "lugha"
+  ],
+  "udsm": [
+    "Chuo Kikuu cha Dar es Salaam",
+    "达累斯萨拉姆大学",
+    "chuo"
+  ],
+  "uon": [
+    "Chuo Kikuu cha Nairobi",
+    "内罗毕大学",
+    "chuo"
+  ]
+}

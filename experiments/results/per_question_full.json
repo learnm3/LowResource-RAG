@@ -1,0 +1,629 @@
+[
+  {
+    "qid": "TE01",
+    "question": "Mji mkuu wa nchi ambayo Mlima Kenya unapatikana ni upi?",
+    "question_zh": "肯尼亚山 所在国家的首都是哪座城市？",
+    "gold": "Nairobi",
+    "gold_path": [
+      12,
+      2
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Nairobi",
+    "abstain": false,
+    "confidence": 0.9675,
+    "path": [
+      2
+    ],
+    "relations_zh": [
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE02",
+    "question": "Mji mkuu wa nchi ambayo Hifadhi ya Serengeti unapatikana ni upi?",
+    "question_zh": "塞伦盖蒂国家公园 所在国家的首都是哪座城市？",
+    "gold": "Dodoma",
+    "gold_path": [
+      13,
+      0
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Dodoma",
+    "abstain": false,
+    "confidence": 0.9671,
+    "path": [
+      13,
+      0
+    ],
+    "relations_zh": [
+      "位于",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE03",
+    "question": "Mji mkuu wa nchi ambayo Hifadhi ya Maasai Mara unapatikana ni upi?",
+    "question_zh": "马赛马拉保护区 所在国家的首都是哪座城市？",
+    "gold": "Nairobi",
+    "gold_path": [
+      14,
+      2
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Nairobi",
+    "abstain": false,
+    "confidence": 0.9651,
+    "path": [
+      14,
+      2
+    ],
+    "relations_zh": [
+      "位于",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE04",
+    "question": "Mji mkuu wa nchi ambayo Mto Tana unapatikana ni upi?",
+    "question_zh": "塔纳河 所在国家的首都是哪座城市？",
+    "gold": "Nairobi",
+    "gold_path": [
+      15,
+      2
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Nairobi",
+    "abstain": false,
+    "confidence": 0.8852,
+    "path": [
+      15,
+      2
+    ],
+    "relations_zh": [
+      "位于",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE05",
+    "question": "Rais wa kwanza wa nchi yenye Mlima Kilimanjaro alikuwa nani?",
+    "question_zh": "拥有乞力马扎罗山的国家的首任总统是谁？",
+    "gold": "Julius Nyerere",
+    "gold_path": [
+      11,
+      36
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Julius Nyerere",
+    "abstain": false,
+    "confidence": 0.9731,
+    "path": [
+      11,
+      36
+    ],
+    "relations_zh": [
+      "位于",
+      "首任总统"
+    ]
+  },
+  {
+    "qid": "TE06",
+    "question": "Rais wa kwanza wa nchi yenye Mlima Kenya alikuwa nani?",
+    "question_zh": "拥有肯尼亚山的国家的首任总统是谁？",
+    "gold": "Jomo Kenyatta",
+    "gold_path": [
+      12,
+      37
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Jomo Kenyatta",
+    "abstain": false,
+    "confidence": 0.9879,
+    "path": [
+      37
+    ],
+    "relations_zh": [
+      "首任总统"
+    ]
+  },
+  {
+    "qid": "TE07",
+    "question": "Rais wa kwanza wa nchi yenye Hifadhi ya Maasai Mara alikuwa nani?",
+    "question_zh": "拥有马赛马拉保护区的国家的首任总统是谁？",
+    "gold": "Jomo Kenyatta",
+    "gold_path": [
+      14,
+      37
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Jomo Kenyatta",
+    "abstain": false,
+    "confidence": 0.9807,
+    "path": [
+      14,
+      37
+    ],
+    "relations_zh": [
+      "位于",
+      "首任总统"
+    ]
+  },
+  {
+    "qid": "TE08",
+    "question": "Lugha rasmi ya Tanzania ina asili gani?",
+    "question_zh": "坦桑尼亚的官方语言起源于哪里？",
+    "gold": "Pwani ya Afrika Mashariki",
+    "gold_path": [
+      42,
+      45
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Pwani ya Afrika Mashariki",
+    "abstain": false,
+    "confidence": 0.9802,
+    "path": [
+      42,
+      45
+    ],
+    "relations_zh": [
+      "官方语言",
+      "起源"
+    ]
+  },
+  {
+    "qid": "TE09",
+    "question": "Lugha rasmi ya Uganda ina asili gani?",
+    "question_zh": "乌干达的官方语言起源于哪里？",
+    "gold": "Pwani ya Afrika Mashariki",
+    "gold_path": [
+      44,
+      45
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Pwani ya Afrika Mashariki",
+    "abstain": false,
+    "confidence": 0.9654,
+    "path": [
+      44,
+      45
+    ],
+    "relations_zh": [
+      "官方语言",
+      "起源"
+    ]
+  },
+  {
+    "qid": "TE10",
+    "question": "Makao makuu ya Umoja wa Afrika yako katika nchi gani?",
+    "question_zh": "非洲联盟总部位于哪个国家？",
+    "gold": "Ethiopia",
+    "gold_path": [
+      47,
+      31
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Ethiopia",
+    "abstain": false,
+    "confidence": 0.988,
+    "path": [
+      47,
+      31
+    ],
+    "relations_zh": [
+      "总部所在地",
+      "位于"
+    ]
+  },
+  {
+    "qid": "TE11",
+    "question": "Mji mkuu wa nchi yenye makao makuu ya Jumuiya ya Afrika Mashariki ni upi?",
+    "question_zh": "东非共同体总部所在国家的首都是哪座城市？",
+    "gold": "Dodoma",
+    "gold_path": [
+      46,
+      24,
+      0
+    ],
+    "hops": 3,
+    "answerable": true,
+    "pred": "Dodoma",
+    "abstain": false,
+    "confidence": 0.9692,
+    "path": [
+      46,
+      24,
+      0
+    ],
+    "relations_zh": [
+      "总部所在地",
+      "位于",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE12",
+    "question": "Nchi ya Arusha ni mwanachama wa shirika gani?",
+    "question_zh": "阿鲁沙所属国家是哪个组织的成员国？",
+    "gold": "Jumuiya ya Afrika Mashariki",
+    "gold_path": [
+      24,
+      48
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Jumuiya ya Afrika Mashariki",
+    "abstain": false,
+    "confidence": 0.9756,
+    "path": [
+      24,
+      48
+    ],
+    "relations_zh": [
+      "位于",
+      "成员国"
+    ]
+  },
+  {
+    "qid": "TE13",
+    "question": "Nchi ya Nairobi ni mwanachama wa shirika gani?",
+    "question_zh": "内罗毕所属国家是哪个组织的成员国？",
+    "gold": "Jumuiya ya Afrika Mashariki",
+    "gold_path": [
+      26,
+      49
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Jumuiya ya Afrika Mashariki",
+    "abstain": false,
+    "confidence": 0.9479,
+    "path": [
+      26,
+      49
+    ],
+    "relations_zh": [
+      "位于",
+      "成员国"
+    ]
+  },
+  {
+    "qid": "TE14",
+    "question": "Nchi ya Kigali ni mwanachama wa shirika gani?",
+    "question_zh": "基加利所属国家是哪个组织的成员国？",
+    "gold": "Jumuiya ya Afrika Mashariki",
+    "gold_path": [
+      28,
+      51
+    ],
+    "hops": 2,
+    "answerable": true,
+    "pred": "Jumuiya ya Afrika Mashariki",
+    "abstain": false,
+    "confidence": 0.9548,
+    "path": [
+      28,
+      51
+    ],
+    "relations_zh": [
+      "位于",
+      "成员国"
+    ]
+  },
+  {
+    "qid": "TE15",
+    "question": "Kwa nchi ya Uganda inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",
+    "question_zh": "与维多利亚湖毗邻的乌干达，其首都是哪座城市？",
+    "gold": "Kampala",
+    "gold_path": [
+      3
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Kampala",
+    "abstain": false,
+    "confidence": 0.971,
+    "path": [
+      18,
+      3
+    ],
+    "relations_zh": [
+      "毗邻",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE16",
+    "question": "Kwa nchi ya Kenya inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",
+    "question_zh": "与维多利亚湖毗邻的肯尼亚，其首都是哪座城市？",
+    "gold": "Nairobi",
+    "gold_path": [
+      2
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Nairobi",
+    "abstain": false,
+    "confidence": 0.97,
+    "path": [
+      17,
+      2
+    ],
+    "relations_zh": [
+      "毗邻",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE17",
+    "question": "Kwa nchi ya Tanzania inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",
+    "question_zh": "与维多利亚湖毗邻的坦桑尼亚，其首都是哪座城市？",
+    "gold": "Dodoma",
+    "gold_path": [
+      0
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Dodoma",
+    "abstain": false,
+    "confidence": 0.9601,
+    "path": [
+      16,
+      0
+    ],
+    "relations_zh": [
+      "毗邻",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE18",
+    "question": "Mji mkuu wa Kenya ni upi?",
+    "question_zh": "肯尼亚的首都是哪座城市？",
+    "gold": "Nairobi",
+    "gold_path": [
+      2
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Nairobi",
+    "abstain": false,
+    "confidence": 0.9768,
+    "path": [
+      2
+    ],
+    "relations_zh": [
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE19",
+    "question": "Mji mkuu wa Uganda ni upi?",
+    "question_zh": "乌干达的首都是哪座城市？",
+    "gold": "Kampala",
+    "gold_path": [
+      3
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Kampala",
+    "abstain": false,
+    "confidence": 0.9854,
+    "path": [
+      3
+    ],
+    "relations_zh": [
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE20",
+    "question": "Mji mkuu wa Rwanda ni upi?",
+    "question_zh": "卢旺达的首都是哪座城市？",
+    "gold": "Kigali",
+    "gold_path": [
+      4
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Kigali",
+    "abstain": false,
+    "confidence": 0.9916,
+    "path": [
+      4
+    ],
+    "relations_zh": [
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE21",
+    "question": "Mji mkuu wa Ethiopia ni upi?",
+    "question_zh": "埃塞俄比亚的首都是哪座城市？",
+    "gold": "Addis Ababa",
+    "gold_path": [
+      7
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Addis Ababa",
+    "abstain": false,
+    "confidence": 0.9937,
+    "path": [
+      7
+    ],
+    "relations_zh": [
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE22",
+    "question": "Mji mkuu wa Msumbiji ni upi?",
+    "question_zh": "莫桑比克的首都是哪座城市？",
+    "gold": "Maputo",
+    "gold_path": [
+      10
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Maputo",
+    "abstain": false,
+    "confidence": 0.9928,
+    "path": [
+      10
+    ],
+    "relations_zh": [
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE23",
+    "question": "Lugha rasmi ya Tanzania ni ipi?",
+    "question_zh": "坦桑尼亚的官方语言是什么？",
+    "gold": "Kiswahili",
+    "gold_path": [
+      42
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Kiswahili",
+    "abstain": false,
+    "confidence": 0.9789,
+    "path": [
+      42
+    ],
+    "relations_zh": [
+      "官方语言"
+    ]
+  },
+  {
+    "qid": "TE24",
+    "question": "Makao makuu ya Umoja wa Afrika yako wapi?",
+    "question_zh": "非洲联盟的总部在哪里？",
+    "gold": "Addis Ababa",
+    "gold_path": [
+      47
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Addis Ababa",
+    "abstain": false,
+    "confidence": 0.9972,
+    "path": [
+      47
+    ],
+    "relations_zh": [
+      "总部所在地"
+    ]
+  },
+  {
+    "qid": "TE25",
+    "question": "Rais wa kwanza wa Kenya alikuwa nani?",
+    "question_zh": "肯尼亚的首任总统是谁？",
+    "gold": "Jomo Kenyatta",
+    "gold_path": [
+      37
+    ],
+    "hops": 1,
+    "answerable": true,
+    "pred": "Jomo Kenyatta",
+    "abstain": false,
+    "confidence": 0.987,
+    "path": [
+      37
+    ],
+    "relations_zh": [
+      "首任总统"
+    ]
+  },
+  {
+    "qid": "TE26",
+    "question": "Makao makuu ya Jumuiya ya Ulaya yako katika nchi gani?",
+    "question_zh": "欧盟总部位于哪个国家？",
+    "gold": null,
+    "gold_path": [],
+    "hops": 0,
+    "answerable": false,
+    "pred": "Tanzania",
+    "abstain": false,
+    "confidence": 0.7574,
+    "path": [
+      46,
+      24
+    ],
+    "relations_zh": [
+      "总部所在地",
+      "位于"
+    ]
+  },
+  {
+    "qid": "TE27",
+    "question": "Nchi ya Mto Amazonas ni mwanachama wa shirika gani?",
+    "question_zh": "亚马逊河所在国家是哪个组织的成员国？",
+    "gold": null,
+    "gold_path": [],
+    "hops": 0,
+    "answerable": false,
+    "pred": "Sina uhakika: ushahidi hautoshi (证据不足，拒绝作答).",
+    "abstain": true,
+    "confidence": 0.1519,
+    "path": [
+      54,
+      48
+    ],
+    "relations_zh": [
+      "起始地",
+      "成员国"
+    ]
+  },
+  {
+    "qid": "TE28",
+    "question": "Chuo Kikuu cha Kilimanjaro kiko katika mji gani?",
+    "question_zh": "乞力马扎罗大学位于哪座城市？",
+    "gold": null,
+    "gold_path": [],
+    "hops": 0,
+    "answerable": false,
+    "pred": "Sina uhakika: ushahidi hautoshi (证据不足，拒绝作答).",
+    "abstain": true,
+    "confidence": 0.1344,
+    "path": [
+      11,
+      0
+    ],
+    "relations_zh": [
+      "位于",
+      "首都"
+    ]
+  },
+  {
+    "qid": "TE29",
+    "question": "Lugha rasmi ya nchi inayopakana na Bahari ya Atlantiki ni ipi?",
+    "question_zh": "濒临大西洋的国家的官方语言是什么？",
+    "gold": null,
+    "gold_path": [],
+    "hops": 0,
+    "answerable": false,
+    "pred": "Sina uhakika: ushahidi hautoshi (证据不足，拒绝作答).",
+    "abstain": true,
+    "confidence": 0.4914,
+    "path": [
+      21,
+      42
+    ],
+    "relations_zh": [
+      "毗邻",
+      "官方语言"
+    ]
+  }
+]

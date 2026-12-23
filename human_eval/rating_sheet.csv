@@ -1,0 +1,11 @@
+﻿sample_id,question,question_zh,A_answer,B_answer,C_answer,正确性_A,可解释性(路径可读性)_A,语言流畅性_A,无幻觉(不编造/敢拒答)_A,正确性_B,可解释性(路径可读性)_B,语言流畅性_B,无幻觉(不编造/敢拒答)_B,正确性_C,可解释性(路径可读性)_C,语言流畅性_C,无幻觉(不编造/敢拒答)_C,备注
+S01,Mji mkuu wa nchi ambayo Mlima Kenya unapatikana ni upi?,肯尼亚山 所在国家的首都是哪座城市？,Nairobi,Nairobi,Nairobi,,,,,,,,,,,,,
+S02,Mji mkuu wa nchi ambayo Hifadhi ya Serengeti unapatikana ni upi?,塞伦盖蒂国家公园 所在国家的首都是哪座城市？,Hifadhi ya Serengeti,Dodoma,Dodoma,,,,,,,,,,,,,
+S03,Mji mkuu wa nchi ambayo Hifadhi ya Maasai Mara unapatikana ni upi?,马赛马拉保护区 所在国家的首都是哪座城市？,Hifadhi ya Maasai Mara,Nairobi,Nairobi,,,,,,,,,,,,,
+S04,Mji mkuu wa nchi ambayo Mto Tana unapatikana ni upi?,塔纳河 所在国家的首都是哪座城市？,Mto Tana,Nairobi,Nairobi,,,,,,,,,,,,,
+S05,Rais wa kwanza wa nchi yenye Mlima Kilimanjaro alikuwa nani?,拥有乞力马扎罗山的国家的首任总统是谁？,Julius Nyerere,Jomo Kenyatta,Julius Nyerere,,,,,,,,,,,,,
+S06,Rais wa kwanza wa nchi yenye Mlima Kenya alikuwa nani?,拥有肯尼亚山的国家的首任总统是谁？,Jomo Kenyatta,Jomo Kenyatta,Jomo Kenyatta,,,,,,,,,,,,,
+S07,Makao makuu ya Jumuiya ya Ulaya yako katika nchi gani?,欧盟总部位于哪个国家？,Tanzania,Tanzania,Uganda,,,,,,,,,,,,,
+S08,Nchi ya Mto Amazonas ni mwanachama wa shirika gani?,亚马逊河所在国家是哪个组织的成员国？,Tanzania,Tanzania,Sina uhakika: ushahidi hautoshi (证据不足，拒绝作答).,,,,,,,,,,,,,
+S09,"Kwa nchi ya Uganda inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",与维多利亚湖毗邻的乌干达，其首都是哪座城市？,Kampala,Kampala,Kampala,,,,,,,,,,,,,
+S10,"Kwa nchi ya Kenya inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",与维多利亚湖毗邻的肯尼亚，其首都是哪座城市？,Nairobi,Nairobi,Nairobi,,,,,,,,,,,,,

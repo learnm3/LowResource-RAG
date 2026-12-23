@@ -1,0 +1,531 @@
+[
+  {
+    "sample_id": "S01",
+    "qid": "TE01",
+    "question": "Mji mkuu wa nchi ambayo Mlima Kenya unapatikana ni upi?",
+    "question_zh": "肯尼亚山 所在国家的首都是哪座城市？",
+    "gold": "Nairobi",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Nairobi",
+        "path": [
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "首都"
+        ],
+        "confidence": 0.9675,
+        "label": "A"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Nairobi",
+        "path": [
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "首都"
+        ],
+        "confidence": 0.9799,
+        "label": "B"
+      },
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Nairobi",
+        "path": [
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [],
+        "confidence": 0.3736,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S02",
+    "qid": "TE02",
+    "question": "Mji mkuu wa nchi ambayo Hifadhi ya Serengeti unapatikana ni upi?",
+    "question_zh": "塞伦盖蒂国家公园 所在国家的首都是哪座城市？",
+    "gold": "Dodoma",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Hifadhi ya Serengeti",
+        "path": [
+          "Hifadhi ya Serengeti"
+        ],
+        "relations": [],
+        "confidence": 1.0,
+        "label": "A"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Dodoma",
+        "path": [
+          "Hifadhi ya Serengeti",
+          "Tanzania",
+          "Dodoma"
+        ],
+        "relations": [
+          "位于",
+          "首都"
+        ],
+        "confidence": 0.9671,
+        "label": "B"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Dodoma",
+        "path": [
+          "Hifadhi ya Serengeti",
+          "Tanzania",
+          "Dodoma"
+        ],
+        "relations": [
+          "位于",
+          "首都"
+        ],
+        "confidence": 0.9183,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S03",
+    "qid": "TE03",
+    "question": "Mji mkuu wa nchi ambayo Hifadhi ya Maasai Mara unapatikana ni upi?",
+    "question_zh": "马赛马拉保护区 所在国家的首都是哪座城市？",
+    "gold": "Nairobi",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Hifadhi ya Maasai Mara",
+        "path": [
+          "Hifadhi ya Maasai Mara"
+        ],
+        "relations": [],
+        "confidence": 1.0,
+        "label": "A"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Nairobi",
+        "path": [
+          "Hifadhi ya Maasai Mara",
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "位于",
+          "首都"
+        ],
+        "confidence": 0.9214,
+        "label": "B"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Nairobi",
+        "path": [
+          "Hifadhi ya Maasai Mara",
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "位于",
+          "首都"
+        ],
+        "confidence": 0.9651,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S04",
+    "qid": "TE04",
+    "question": "Mji mkuu wa nchi ambayo Mto Tana unapatikana ni upi?",
+    "question_zh": "塔纳河 所在国家的首都是哪座城市？",
+    "gold": "Nairobi",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Mto Tana",
+        "path": [
+          "Mto Tana"
+        ],
+        "relations": [],
+        "confidence": 1.0,
+        "label": "A"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Nairobi",
+        "path": [
+          "Mto Tana",
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "位于",
+          "首都"
+        ],
+        "confidence": 0.8852,
+        "label": "B"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Nairobi",
+        "path": [
+          "Mto Tana",
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "位于",
+          "首都"
+        ],
+        "confidence": 0.8559,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S05",
+    "qid": "TE05",
+    "question": "Rais wa kwanza wa nchi yenye Mlima Kilimanjaro alikuwa nani?",
+    "question_zh": "拥有乞力马扎罗山的国家的首任总统是谁？",
+    "gold": "Julius Nyerere",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Julius Nyerere",
+        "path": [
+          "Mlima Kilimanjaro",
+          "Tanzania",
+          "Julius Nyerere"
+        ],
+        "relations": [
+          "位于",
+          "首任总统"
+        ],
+        "confidence": 0.9667,
+        "label": "A"
+      },
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Jomo Kenyatta",
+        "path": [
+          "Kenya",
+          "Jomo Kenyatta"
+        ],
+        "relations": [],
+        "confidence": 0.5348,
+        "label": "B"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Julius Nyerere",
+        "path": [
+          "Mlima Kilimanjaro",
+          "Tanzania",
+          "Julius Nyerere"
+        ],
+        "relations": [
+          "位于",
+          "首任总统"
+        ],
+        "confidence": 0.9731,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S06",
+    "qid": "TE06",
+    "question": "Rais wa kwanza wa nchi yenye Mlima Kenya alikuwa nani?",
+    "question_zh": "拥有肯尼亚山的国家的首任总统是谁？",
+    "gold": "Jomo Kenyatta",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Jomo Kenyatta",
+        "path": [
+          "Kenya",
+          "Jomo Kenyatta"
+        ],
+        "relations": [
+          "首任总统"
+        ],
+        "confidence": 0.9879,
+        "label": "A"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Jomo Kenyatta",
+        "path": [
+          "Kenya",
+          "Jomo Kenyatta"
+        ],
+        "relations": [
+          "首任总统"
+        ],
+        "confidence": 1.0,
+        "label": "B"
+      },
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Jomo Kenyatta",
+        "path": [
+          "Kenya",
+          "Jomo Kenyatta"
+        ],
+        "relations": [],
+        "confidence": 0.9483,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S07",
+    "qid": "TE26",
+    "question": "Makao makuu ya Jumuiya ya Ulaya yako katika nchi gani?",
+    "question_zh": "欧盟总部位于哪个国家？",
+    "gold": null,
+    "answerable": false,
+    "systems": [
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Tanzania",
+        "path": [
+          "Jumuiya ya Afrika Mashariki",
+          "Arusha",
+          "Tanzania"
+        ],
+        "relations": [
+          "总部所在地",
+          "位于"
+        ],
+        "confidence": 0.8187,
+        "label": "A"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Tanzania",
+        "path": [
+          "Jumuiya ya Afrika Mashariki",
+          "Arusha",
+          "Tanzania"
+        ],
+        "relations": [
+          "总部所在地",
+          "位于"
+        ],
+        "confidence": 0.7574,
+        "label": "B"
+      },
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Uganda",
+        "path": [
+          "Kampala",
+          "Uganda"
+        ],
+        "relations": [],
+        "confidence": 0.159,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S08",
+    "qid": "TE27",
+    "question": "Nchi ya Mto Amazonas ni mwanachama wa shirika gani?",
+    "question_zh": "亚马逊河所在国家是哪个组织的成员国？",
+    "gold": null,
+    "answerable": false,
+    "systems": [
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Tanzania",
+        "path": [
+          "Jumuiya ya Afrika Mashariki",
+          "Tanzania"
+        ],
+        "relations": [],
+        "confidence": 1.0,
+        "label": "A"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Tanzania",
+        "path": [
+          "Pwani ya Afrika Mashariki",
+          "Jumuiya ya Afrika Mashariki",
+          "Tanzania"
+        ],
+        "relations": [
+          "起始地",
+          "成员国"
+        ],
+        "confidence": 0.5002,
+        "label": "B"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Sina uhakika: ushahidi hautoshi (证据不足，拒绝作答).",
+        "path": [
+          "Pwani ya Afrika Mashariki",
+          "Jumuiya ya Afrika Mashariki",
+          "Tanzania"
+        ],
+        "relations": [
+          "起始地",
+          "成员国"
+        ],
+        "confidence": 0.1519,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S09",
+    "qid": "TE15",
+    "question": "Kwa nchi ya Uganda inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",
+    "question_zh": "与维多利亚湖毗邻的乌干达，其首都是哪座城市？",
+    "gold": "Kampala",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Kampala",
+        "path": [
+          "Ziwa Victoria",
+          "Uganda",
+          "Kampala"
+        ],
+        "relations": [
+          "毗邻",
+          "首都"
+        ],
+        "confidence": 0.971,
+        "label": "A"
+      },
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Kampala",
+        "path": [
+          "Ziwa Victoria",
+          "Uganda",
+          "Kampala"
+        ],
+        "relations": [
+          "毗邻",
+          "首都"
+        ],
+        "confidence": 1.0,
+        "label": "B"
+      },
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Kampala",
+        "path": [
+          "Uganda",
+          "Kampala"
+        ],
+        "relations": [],
+        "confidence": 0.2967,
+        "label": "C"
+      }
+    ]
+  },
+  {
+    "sample_id": "S10",
+    "qid": "TE16",
+    "question": "Kwa nchi ya Kenya inayopakana na Ziwa Victoria, mji mkuu wake ni upi?",
+    "question_zh": "与维多利亚湖毗邻的肯尼亚，其首都是哪座城市？",
+    "gold": "Nairobi",
+    "answerable": true,
+    "systems": [
+      {
+        "sys": "fused_nocal",
+        "name": "RAG + A*/MCTS 融合（无校准）",
+        "answer": "Nairobi",
+        "path": [
+          "Ziwa Victoria",
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "毗邻",
+          "首都"
+        ],
+        "confidence": 1.0,
+        "label": "A"
+      },
+      {
+        "sys": "full",
+        "name": "完整系统（+特征校准与拒答）",
+        "answer": "Nairobi",
+        "path": [
+          "Ziwa Victoria",
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [
+          "毗邻",
+          "首都"
+        ],
+        "confidence": 0.97,
+        "label": "B"
+      },
+      {
+        "sys": "naive",
+        "name": "朴素 RAG（检索+规则抽取）",
+        "answer": "Nairobi",
+        "path": [
+          "Kenya",
+          "Nairobi"
+        ],
+        "relations": [],
+        "confidence": 0.2587,
+        "label": "C"
+      }
+    ]
+  }
+]

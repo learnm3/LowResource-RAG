@@ -1,0 +1,31 @@
+﻿sample_id,label,system,system_name,answer,gold
+S01,A,full,完整系统（+特征校准与拒答）,Nairobi,Nairobi
+S01,B,fused_nocal,RAG + A*/MCTS 融合（无校准）,Nairobi,Nairobi
+S01,C,naive,朴素 RAG（检索+规则抽取）,Nairobi,Nairobi
+S02,A,naive,朴素 RAG（检索+规则抽取）,Hifadhi ya Serengeti,Dodoma
+S02,B,full,完整系统（+特征校准与拒答）,Dodoma,Dodoma
+S02,C,fused_nocal,RAG + A*/MCTS 融合（无校准）,Dodoma,Dodoma
+S03,A,naive,朴素 RAG（检索+规则抽取）,Hifadhi ya Maasai Mara,Nairobi
+S03,B,fused_nocal,RAG + A*/MCTS 融合（无校准）,Nairobi,Nairobi
+S03,C,full,完整系统（+特征校准与拒答）,Nairobi,Nairobi
+S04,A,naive,朴素 RAG（检索+规则抽取）,Mto Tana,Nairobi
+S04,B,full,完整系统（+特征校准与拒答）,Nairobi,Nairobi
+S04,C,fused_nocal,RAG + A*/MCTS 融合（无校准）,Nairobi,Nairobi
+S05,A,fused_nocal,RAG + A*/MCTS 融合（无校准）,Julius Nyerere,Julius Nyerere
+S05,B,naive,朴素 RAG（检索+规则抽取）,Jomo Kenyatta,Julius Nyerere
+S05,C,full,完整系统（+特征校准与拒答）,Julius Nyerere,Julius Nyerere
+S06,A,full,完整系统（+特征校准与拒答）,Jomo Kenyatta,Jomo Kenyatta
+S06,B,fused_nocal,RAG + A*/MCTS 融合（无校准）,Jomo Kenyatta,Jomo Kenyatta
+S06,C,naive,朴素 RAG（检索+规则抽取）,Jomo Kenyatta,Jomo Kenyatta
+S07,A,fused_nocal,RAG + A*/MCTS 融合（无校准）,Tanzania,(不可回答)
+S07,B,full,完整系统（+特征校准与拒答）,Tanzania,(不可回答)
+S07,C,naive,朴素 RAG（检索+规则抽取）,Uganda,(不可回答)
+S08,A,naive,朴素 RAG（检索+规则抽取）,Tanzania,(不可回答)
+S08,B,fused_nocal,RAG + A*/MCTS 融合（无校准）,Tanzania,(不可回答)
+S08,C,full,完整系统（+特征校准与拒答）,Sina uhakika: ushahidi hautoshi (证据不足，拒绝作答).,(不可回答)
+S09,A,full,完整系统（+特征校准与拒答）,Kampala,Kampala
+S09,B,fused_nocal,RAG + A*/MCTS 融合（无校准）,Kampala,Kampala
+S09,C,naive,朴素 RAG（检索+规则抽取）,Kampala,Kampala
+S10,A,fused_nocal,RAG + A*/MCTS 融合（无校准）,Nairobi,Nairobi
+S10,B,full,完整系统（+特征校准与拒答）,Nairobi,Nairobi
+S10,C,naive,朴素 RAG（检索+规则抽取）,Nairobi,Nairobi

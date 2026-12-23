@@ -1,0 +1,17 @@
+{
+  "threshold": 0.5101032581962602,
+  "weights": {
+    "top1_retrieval": -0.1918,
+    "top3_retrieval_mean": -0.5155,
+    "path_score": 0.9256,
+    "length_prior": 0.1122,
+    "astar_mcts_agreement": 0.0,
+    "evidence_hit": 0.4693,
+    "relation_match": 0.0,
+    "entity_link_conf": 0.9746
+  },
+  "bias": 2.849,
+  "n_calibration_samples": 12,
+  "positive": 10,
+  "negative": 2
+}
